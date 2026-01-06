@@ -1,0 +1,140 @@
+/* Reset بسيط */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  background: linear-gradient(135deg, #eef2f7, #d9e2ec);
+  margin: 0;
+  padding: 20px;
+}
+
+/* Container */
+.container {
+  background: #ffffff;
+  width: 100%;
+  max-width: 460px;
+  margin: auto;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Titles */
+h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #1f2933;
+}
+
+h3 {
+  text-align: center;
+  margin: 18px 0 10px;
+  color: #374151;
+  font-size: 16px;
+}
+
+/* Labels */
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: 600;
+  font-size: 14px;
+  color: #374151;
+}
+
+/* Inputs & Selects */
+input,
+select {
+  width: 100%;
+  padding: 8px 10px;
+  margin-top: 4px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  font-size: 14px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+/* HR */
+hr {
+  border: none;
+  border-top: 1px dashed #cbd5e1;
+  margin: 16px 0;
+}
+
+/* Buttons */
+button {
+  margin-top: 14px;
+  width: 100%;
+  padding: 11px;
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  transition: background 0.2s, transform 0.1s, box-shadow 0.1s;
+}
+
+button:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+button:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+/* Save PDF Button */
+button:nth-of-type(2) {
+  background: #16a34a;
+}
+
+button:nth-of-type(2):hover {
+  background: #15803d;
+}
+
+/* Result Box */
+#result {
+  margin-top: 20px;
+  background: #f8fafc;
+  padding: 14px;
+  border-radius: 8px;
+  border-left: 4px solid #2563eb;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #1f2933;
+}
+
+/* Result strong */
+#result strong {
+  color: #111827;
+}
+
+/* PDF print optimization */
+@media print {
+  body {
+    background: white;
+    padding: 0;
+  }
+
+  .container {
+    box-shadow: none;
+    border-radius: 0;
+  }
+
+  button {
+    display: none;
+  }
+}
